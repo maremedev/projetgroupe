@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+targetNamespace="http://example.org/hopital/types"
+xmlns:tns="http://example.org/hopital/types">
+
+
+<xs:simpleType name="GroupeSanguin">
+<xs:restriction base="xs:string">
+<xs:enumeration value="A+"/>
+<xs:enumeration value="A-"/>
+<xs:enumeration value="B+"/>
+<xs:enumeration value="B-"/>
+<xs:enumeration value="AB+"/>
+<xs:enumeration value="AB-"/>
+<xs:enumeration value="O+"/>
+<xs:enumeration value="O-"/>
+</xs:restriction>
+</xs:simpleType>
+
+<xs:simpleType name="SpecialiteMedecin">
+<xs:restriction base="xs:string">
+<xs:enumeration value="Généraliste"/>
+<xs:enumeration value="Cardiologue"/>
+<xs:enumeration value="Pédiatre"/>
+<xs:enumeration value="Chirurgien"/>
+<xs:enumeration value="Neurologue"/>
+<xs:enumeration value="Dermatologue"/>
+<xs:enumeration value="Radiologue"/>
+<xs:enumeration value="Anesthésiste"/>
+</xs:restriction>
+</xs:simpleType>
+
+<xs:simpleType name="TypeExamen">
+<xs:restriction base="xs:string">
+<xs:enumeration value="Analyse de sang"/>
+<xs:enumeration value="Radiographie"/>
+<xs:enumeration value="IRM"/>
+<xs:enumeration value="Scanner"/>
+<xs:enumeration value="Échographie"/>
+<xs:enumeration value="Autre"/>
+</xs:restriction>
+</xs:simpleType>
+<xs:simpleType name="BooleanStringType">
+<xs:restriction base="xs:string">
+<xs:enumeration value="true"/>
+<xs:enumeration value="false"/>
+</xs:restriction>
+</xs:simpleType>
+
+
+</xs:schema>

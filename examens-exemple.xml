@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<examens xmlns="http://www.hopital.com/soins"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.hopital.com/soins soins.xsd">
+
+  <examen id="EXAM-00000001">
+    <type>Analyse de sang</type>
+    <dateRealisation>22-07-20012</dateRealisation>
+    <numeroPatient>PAT-00000001</numeroPatient>
+    <resultats>Globules blancs : normaux</resultats>
+    <commentairesTechnicien>Aucun problème </commentairesTechnicien>
+    <urgent>true</urgent>
+  </examen>
+
+  <examen id="EXAM-00000002">
+    <type>Radiographie</type>
+    <dateRealisation>06-11-2024</dateRealisation>
+    <numeroPatient>PAT-00000002</numeroPatient>
+    <resultats>Inflammation intestinale</resultats>
+    <commentairesTechnicien>Image claire</commentairesTechnicien>
+    <urgent>true</urgent>
+  </examen>
+
+  <examen id="EXAM-00000003">
+    <type>IRM</type>
+    <dateRealisation>10-12-2004</dateRealisation>
+    <numeroPatient>PAT-00000003</numeroPatient>
+    <resultats>IRM cérébrale normale</resultats>
+    <commentairesTechnicien>Rien à signaler</commentairesTechnicien>
+    <urgent>false</urgent>
+  </examen>
+</examens>

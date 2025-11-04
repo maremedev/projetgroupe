@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patients xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="patients.xsd">
+<Patient numero="PAT-00000001">
+  <EtatCivil>
+    <Nom>Diallo</Nom>
+    <Prenom>Aissatou</Prenom>
+    <DateNaissance>1990-04-15</DateNaissance>
+    <Sexe>F</Sexe>
+    </EtatCivil>
+    <CNI>1234567890</CNI>
+    <GroupeSanguin>A+</GroupeSanguin>
+        <ContactUrgence>
+            <Nom>Diallo </Nom>
+            <Relation>Père</Relation>
+            <Telephone>771234567</Telephone>
+        </ContactUrgence>
+    <Allergie>Pénicilline</Allergie>
+    <MaladieChronique>Asthme</MaladieChronique>
+</Patient>
+
+
+<Patient numero="PAT-00000002">
+    <EtatCivil>
+        <Nom>Fall</Nom>
+        <Prenom>Moussa</Prenom>
+        <DateNaissance>23-12-2015</DateNaissance>
+        <Sexe>M</Sexe>
+     </EtatCivil>
+        <Passeport>AA998877</Passeport>
+        <GroupeSanguin>O-</GroupeSanguin>
+        <ContactUrgence>
+            <Nom>Fall </Nom>
+            <Relation>Sœur</Relation>
+            <Telephone>781112233</Telephone>
+        </ContactUrgence>
+</Patient>
+
+
+<Patient numero="PAT-00000003">
+ <EtatCivil>
+    <Nom>Sow</Nom>
+    <Prenom>Karim</Prenom>
+    <DateNaissance>01-12-2000</DateNaissance>
+    <Sexe>M</Sexe>
+</EtatCivil>
+    <CNI>9876543210</CNI>
+    <GroupeSanguin>AB+</GroupeSanguin>
+        <ContactUrgence>
+            <Nom>Sow</Nom>
+            <Relation>Mére</Relation>
+            <Telephone>760998877</Telephone>
+        </ContactUrgence>
+</Patient>
+
+<Patient numero="PAT-00000004">
+ <EtatCivil>
+    <Nom>Dia</Nom>
+    <Prenom>Modou</Prenom>
+    <DateNaissance>13-07-2012</DateNaissance>
+    <Sexe>M</Sexe>
+</EtatCivil>
+    <CNI>109876432</CNI>
+    <GroupeSanguin>O+</GroupeSanguin>
+        <ContactUrgence>
+            <Nom>Dia</Nom>
+            <Relation>Amis</Relation>
+            <Telephone>772349908</Telephone>
+        </ContactUrgence>
+</Patient>
+
+<Patient numero="PAT-00000005">
+ <EtatCivil>
+    <Nom>Diagne</Nom>
+    <Prenom>Awa</Prenom>
+    <DateNaissance>15-01-2015</DateNaissance>
+    <Sexe>F</Sexe>
+</EtatCivil>
+    <CNI>1444239087</CNI>
+    <GroupeSanguin>AB</GroupeSanguin>
+        <ContactUrgence>
+            <Nom>Diagne</Nom>
+            <Relation>Frére</Relation>
+            <Telephone>781236509</Telephone>
+        </ContactUrgence>
+</Patient>
+</Patients>

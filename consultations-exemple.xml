@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<consultations xmlns="http://www.hopital.com/soins"
+               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:schemaLocation="http://www.hopital.com/soins soins.xsd">
+
+  <consultation id="CONS-20251001-0001">
+    <dateHeure>2025-10-01T09:2:00</dateHeure>
+    <numeroPatient>PAT-00000001</numeroPatient>
+    <matriculeMedecin>MED-00001</matriculeMedecin>
+    <motif>Toux persistante</motif>
+    <symptomes>
+      <symptome>Toux</symptome>
+      <symptome>Fatigue</symptome>
+    </symptomes>
+    <diagnostic>Bronchite légère</diagnostic>
+    <prescriptions>
+      <prescription>
+        <medicament>Amoxicilline</medicament>
+        <dosage>500mg</dosage>
+        <posologie>3 fois par jour</posologie>
+        <duree>7</duree>
+      </prescription>
+    </prescriptions>
+  </consultation>
+
+  <consultation id="CONS-20251005-0002">
+    <dateHeure>2025-10-05T11:00:00</dateHeure>
+    <numeroPatient>PAT-00000002</numeroPatient>
+    <matriculeMedecin>MED-00002</matriculeMedecin>
+    <motif>Douleurs abdominales</motif>
+    <symptomes>
+      <symptome>Fièvre</symptome>
+      <symptome>Nausées</symptome>
+    </symptomes>
+    <diagnostic>Infection gastrique</diagnostic>
+    <prescriptions>
+      <prescription>
+        <medicament>ubuproféne</medicament>
+        <dosage>20mg</dosage>
+        <posologie>1 fois par jour</posologie>
+        <duree>10</duree>
+      </prescription>
+    </prescriptions>
+  </consultation>
+
+
+<consultation id="CONS-220221012-0003">
+    <dateHeure>2022-11-01T11:23:00</dateHeure>
+    <numeroPatient>PAT-00000003</numeroPatient>
+    <matriculeMedecin>MED-00003</matriculeMedecin>
+    <motif>Mal a tete</motif>
+    <symptomes>
+        <symptome>Fièvre</symptome>
+        <symptome>Trembler</symptome>
+    </symptomes>
+    <diagnostic>Temperature tension</diagnostic>
+    <prescriptions>
+        <prescription>
+            <medicament>Dunapare</medicament>
+            <dosage>200mg</dosage>
+            <posologie>2 fois par jour</posologie>
+            <duree>5</duree>
+        </prescription>
+    </prescriptions>
+</consultation>
+
+<consultation id="CONS-203411234-000">
+    <dateHeure>2021-12-07T11:10:00</dateHeure>
+    <numeroPatient>PAT-00000004</numeroPatient>
+    <matriculeMedecin>MED-00004</matriculeMedecin>
+    <motif>Diabéte</motif>
+    <symptomes>
+      <symptome>sucre</symptome>
+      <symptome>Nausées</symptome>
+    </symptomes>
+    <diagnostic>plait</diagnostic>
+    <prescriptions>
+      <prescription>
+        <medicament>CA5000</medicament>
+        <dosage>200mg</dosage>
+        <posologie>2 fois par jour</posologie>
+        <duree>4</duree>
+      </prescription>
+    </prescriptions>
+  </consultation>
+</consultations>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema-instance">
+   <xs:element name="Patients">
+<xs:complexType>
+<xs:sequence>
+<xs:element name="Patient" type="xs:string" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+</xs:element>
+<xs:complexType name="EtatCivil">
+<xs:sequence>
+<xs:element name="Nom" type="xs:string"/>
+<xs:element name="Prenom" type="xs:string"/>
+<xs:element name="DateNaissance" type="xs:date"/>
+<xs:element name="Sexe">
+<xs:simpleType>
+<xs:restriction base="xs:string">
+<xs:enumeration value="M"/>
+<xs:enumeration value="F"/>
+</xs:restriction>
+</xs:simpleType>
+</xs:element>
+<xs:element name="CNI" type="xs:string"/>
+<xs:element name="Passeport" type="xs:string"/>
+<xs:element name="GroupeSanguin" type="xs:string" />
+<xs:element name="ContactUrgence" type="xs:integer"/>
+<xs:complexType >
+<xs:sequence>
+<xs:element name="Nom" type="xs:string"/>
+<xs:element name="Relation" type="xs:string"/>
+<xs:element name="Telephone" type="xs:integer"/>
+</xs:sequence>
+</xs:complexType>
+<xs:element name="Allergie" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+<xs:element name="MaladieChronique" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+<xs:attribute name="numero" use="required">
+<xs:simpleType>
+<xs:restriction base="xs:string">
+<xs:pattern value="PAT-[0-9]{8}"/>
+</xs:restriction>
+</xs:simpleType>
+</xs:attribute>
+</xs:complexType>
+</xs:schema>

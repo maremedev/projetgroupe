@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:pat="http://www.hopital.com/patients"
+           xmlns:pers="http://www.hopital.com/personnel"
+           xmlns:soin="http://www.hopital.com/soins"
+           xmlns:typ="http://www.hopital.com/types"
+           targetNamespace="http://www.hopital.com/hopital"
+           xmlns="http://www.hopital.com/hopital" >
+         
+  <xs:import namespace="http://www.hopital.com/patients" schemaLocation="patients.xsd"/>
+  <xs:import namespace="http://www.hopital.com/personnel" schemaLocation="personnel.xsd"/>
+  <xs:import namespace="http://www.hopital.com/soins" schemaLocation="soins.xsd"/>
+  <xs:import namespace="http://www.hopital.com/types" schemaLocation="types-medicaux.xsd"/>
+  <xs:element name="hopital">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="patients" type="xs:string"/>
+        <xs:element name="personnel" type="xs:string"/>
+        <xs:element name="soins" type="xs:string"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

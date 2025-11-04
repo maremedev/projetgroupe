@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" 
+           xmlns="http://www.hopital.com/soins">
+           
+
+  <xs:element name="consultations">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="consultation" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="dateHeure" type="xs:dateTime"/>
+              <xs:element name="numeroPatient" type="xs:string"/>
+              <xs:element name="matriculeMedecin" type="xs:string"/>
+              <xs:element name="motif" type="xs:string"/>
+              <xs:element name="symptomes">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="symptome" type="xs:string" minOccurs="1" maxOccurs="10"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="diagnostic" type="xs:string"/>
+              <xs:element name="prescriptions" minOccurs="0">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="prescription" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="medicament" type="xs:string"/>
+                          <xs:element name="dosage" type="xs:string"/>
+                          <xs:element name="posologie" type="xs:string"/>
+                          <xs:element name="duree" type="xs:positiveInteger"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="examensDemandes" type="xs:string" minOccurs="0"/>
+              <xs:element name="prochainRendezVous" type="xs:date" minOccurs="0"/>
+            </xs:sequence>
+            <xs:attribute name="id" type="tm:ConsultationID" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="examens">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="examen" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="type" type="tm:TypeExamen"/>
+              <xs:element name="dateRealisation" type="xs:date"/>
+              <xs:element name="numeroPatient" type="xs:string"/>
+              <xs:element name="resultats" type="xs:string"/>
+              <xs:element name="commentairesTechnicien" type="xs:string"/>
+              <xs:element name="urgent" type="xs:boolean"/>
+            </xs:sequence>
+            <xs:attribute name="id" type="tm:ExamenID" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="hospitalisations">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="hospitalisation" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="numeroPatient" type="xs:string"/>
+              <xs:element name="dateAdmission" type="xs:dateTime"/>
+              <xs:element name="dateSortie" type="xs:dateTime" minOccurs="0"/>
+              <xs:element name="service" type="xs:string"/>
+              <xs:element name="medecinResponsable" type="xs:string"/>
+              <xs:element name="motif" type="xs:string"/>
+              <xs:element name="notes" minOccurs="0">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="note" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:simpleContent>
+                          <xs:extension base="xs:string">
+                            <xs:attribute name="date" type="xs:date" use="required"/>
+                          </xs:extension>
+                        </xs:simpleContent>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+            <xs:attribute name="numero" type="tm:HospitalisationID" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>
